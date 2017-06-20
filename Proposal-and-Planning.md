@@ -2,8 +2,8 @@ Welcome to the Orderys wiki!
 
 Proposal
 -Overview/definition
-→ an extensible order management tool //for customers and vendors
-        → designed to provide small businesses with a cost effective way to supervise/track (manage is bit repetitive) current orders(business transactions/services?) and 
+→ an extensible order management tool for customers and vendors
+        → designed to provide small businesses with a cost effective way to supervise or track current orders(business transactions/services?) and 
 -->customers with realistic order fulfillment (wait) times
 //and a way to order
 
