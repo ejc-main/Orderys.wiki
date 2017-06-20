@@ -5,7 +5,7 @@
 -->customers with realistic order fulfillment (wait) times
 //and a way to order
 
-
+## User Stories
 ### General: (38 hr)
 - register, login/logout (2 hr)
 - paypal integration (8 hr)
@@ -41,7 +41,7 @@
 - can setup restaurant stations (4 hr)
 - can view data plots for ordering trends (8 hr)
 
-
+## Sprint Planning
 ### Sprint 1
 * Database design 
 * View design {do a pop) 
@@ -70,13 +70,13 @@
 
 ### TECHNOLOGY STACK:
 - [Jamie] AWS RDS
-- [ERIC] (GitHub, Slack)
-- [Mark/Chantel/ERIC/Jamie] CI/CD pipeline (EC2, Maven, Jenkins)
+- [Eric] (GitHub, Slack)
+- [Mark/Chantel/Eric/Jamie] CI/CD pipeline (EC2, Maven, Jenkins)
 - [Jamie] Hibernate
-- Spring MVC
+- [Everyone] Spring MVC
 - [Eric] jQuery/AJAX
 - [Mark] AngularJS
 - [Chantel] Bootstrap //AngularBootstrap
 - [Jim] Logging with Log4J 
 - [Jim] (Test-Driven Development) unit testing with JUnit 
-- Trello
+- [everyone] Trello
