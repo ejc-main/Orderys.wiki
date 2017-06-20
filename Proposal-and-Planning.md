@@ -1,6 +1,4 @@
-Welcome to the Orderys wiki!
-
-Proposal
+## Proposal
 -Overview/definition
 → an extensible order management tool for customers and vendors
         → designed to provide small businesses with a cost effective way to supervise or track current orders(business transactions/services?) and 
@@ -8,47 +6,43 @@ Proposal
 //and a way to order
 
 
-General:
-- register, login/logout (2hr)
-- paypal integration (8hr)
-- DB design (4hr)
-- upload images//blob stuff (8hr)
-- View design (8hr)
-- inventory tracking (8hr - lowest priority) 
-(30)
+### General: (38 hr)
+- register, login/logout (2 hr)
+- paypal integration (8 hr)
+- DB design (4 hr)
+- upload images//blob stuff (8 hr)
+- View design (8 hr)
+- inventory tracking (8 hr - lowest priority) 
 
 
-Customers:
-- place orders (2hr)
-- customize orders (4hr)
-- cancel orders (1hr)
-- place delayed orders/schedule orders (4hr)
-- search for items to order (4hr)
-- get notified when their orders are completed (2hr)
-- rate order items and locations (8hr)
-(25)
+### Customers: (25 hr)
+- place orders (2 hr)
+- customize orders (4 hr)
+- cancel orders (1 hr)
+- place delayed orders/schedule orders (4 hr)
+- search for items to order (4 hr)
+- get notified when their orders are completed (2 hr)
+- rate order items and locations (8 hr)
 
 
-Employees:
-- can do anything customers can (2hr)
-- view active orders (8hr)
-- mark orders as being handled by themselves (2hr)
-- mark orders as complete (2hr)
--can assign themselves a station (2hr)
--(16)
+### Employees: (16 hr)
+- can do anything customers can (2 hr)
+- view active orders (8 hr)
+- mark orders as being handled by themselves (2 hr)
+- mark orders as complete (2 hr)
+-can assign themselves a station (2 hr)
 
 
-Managers:
-- can do anything employees can (2hr)
-- can register their restaurant        (2hr)
-- managers can edit the menu for their restaurant (8hr)
-- can add employees to their restaurant (2hr)
-- can setup restaurant stations (4hr)
-- can view data plots for ordering trends (8hr)
-(26)
+### Managers: (26 hr)
+- can do anything employees can (2 hr)
+- can register their restaurant (2 hr)
+- managers can edit the menu for their restaurant (8 hr)
+- can add employees to their restaurant (2 hr)
+- can setup restaurant stations (4 hr)
+- can view data plots for ordering trends (8 hr)
 
 
-Sprint 1
+### Sprint 1
 * Database design 
 * View design {do a pop) 
 * Most of service and DAO layers
@@ -59,7 +53,7 @@ Sprint 1
 * Order placement, customization, scheduling, cancellation
 
 
-Sprint 2
+### Sprint 2
 * Whatever doesn’t get finished in first sprint
 * Managers add employees and setup restaurant stations
 * Employees assign themselves to stations
@@ -74,15 +68,15 @@ Sprint 2
 
 
 
-TECHNOLOGY STACK:
-[Jamie] AWS RDS
-[ERIC] (GitHub, Slack)
-[Mark/Chantel/ERIC/Jamie] CI/CD pipeline (EC2, Maven, Jenkins)
-[Jamie] Hibernate
-Spring MVC
-[Eric] jQuery/AJAX
-[Mark] AngularJS
-[Chantel] Bootstrap //AngularBootstrap
-[Jim] Logging with Log4J 
-[Jim] (Test-Driven Development) unit testing with JUnit 
-Trello
+### TECHNOLOGY STACK:
+- [Jamie] AWS RDS
+- [ERIC] (GitHub, Slack)
+- [Mark/Chantel/ERIC/Jamie] CI/CD pipeline (EC2, Maven, Jenkins)
+- [Jamie] Hibernate
+- Spring MVC
+- [Eric] jQuery/AJAX
+- [Mark] AngularJS
+- [Chantel] Bootstrap //AngularBootstrap
+- [Jim] Logging with Log4J 
+- [Jim] (Test-Driven Development) unit testing with JUnit 
+- Trello
