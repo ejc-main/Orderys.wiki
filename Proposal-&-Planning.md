@@ -68,11 +68,6 @@ Sprint 2
 * Inventory tracking (depending on our mood)
 
 
-X-axis: “Sprint Dates” unit: dates
-Y-axis: “Remaining effort” units: hours
-------
-
-
 
 
 TECHNOLOGY STACK:
@@ -96,16 +91,3 @@ Proposal
         → designed to provide small businesses with a cost effective way to supervise/track (manage is bit repetitive) current orders(business transactions/services?) and 
 -->customers with realistic order fulfillment (wait) times
 //and a way to order
-
-
-Due 19 June:
-=======
-Git repo integrated with our group's slack: Complete
-Team name: Null Terminators
-Domain: nullterminus.com
-Team lead: Eric
-Project proposal: Complete
-Assign points to stories: Complete
-Assign stories to team members: Pending
-Create burndown chart: Pending
-________________
