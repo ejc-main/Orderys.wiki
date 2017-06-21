@@ -8,6 +8,7 @@
 ## User Stories
 ### General: (38 hr)
 - register, login/logout (2 hr)
+- view and edit account information
 - paypal integration (8 hr)
 - DB design (4 hr)
 - upload images//blob stuff (8 hr)
